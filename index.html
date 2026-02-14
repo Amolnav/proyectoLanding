@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Dark Mode</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-sans antialiased bg-black text-gray-300">
+    
+    <header class="bg-black/95 backdrop-blur-sm border-b border-zinc-800 fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-white tracking-wide z-50 relative">
+                    CodeCraft
+                </div>
+                
+                <div class="hidden md:flex space-x-4">
+                    <button class="px-6 py-2 text-white border border-zinc-600 rounded-lg hover:bg-zinc-800 transition cursor-pointer">
+                        Registro
+                    </button>
+                    <button class="px-6 py-2 bg-white text-black font-bold rounded-lg hover:bg-gray-200 transition cursor-pointer shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+                        Acceder al Curso
+                    </button>
+                </div>
+                
+                <input type="checkbox" id="menu-toggle" class="hidden peer">
+                
+                <label for="menu-toggle" class="md:hidden cursor-pointer text-white hover:text-gray-300 transition z-50 peer-checked:hidden">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </label>
+
+                <div class="fixed inset-0 bg-black z-[100] h-screen w-screen transform -translate-x-full transition-transform duration-300 ease-in-out md:hidden peer-checked:translate-x-0 flex flex-col justify-center items-center">
+                    
+                    <label for="menu-toggle" class="absolute top-6 right-4 cursor-pointer text-white hover:text-red-500 transition p-2">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </label>
+                    
+                    <div class="flex flex-col items-center space-y-10">
+                        <a href="#" class="text-4xl font-bold text-white hover:text-blue-500 transition tracking-tighter">
+                            Registro
+                        </a>
+                        <a href="#" class="text-4xl font-bold text-white hover:text-blue-500 transition tracking-tighter">
+                            Acceder al Curso
+                        </a>
+                        <a href="#" class="text-2xl text-gray-500 hover:text-white transition mt-8">
+                            Contacto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="h-20"></div>
+
+    <section class="relative bg-[url('pcs-extras.jpg')] bg-cover bg-center bg-no-repeat h-96 md:h-[500px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 drop-shadow-2xl">
+                Domina CSS Desde Cero
+            </h1>
+            <p class="text-lg md:text-2xl mb-8 text-gray-300 drop-shadow-md">
+                Transforma tu carrera profesional con nuestra metodología online probada.
+            </p>
+            <button class="px-8 py-4 bg-white text-black rounded-xl font-bold text-lg hover:bg-gray-200 transition transform hover:scale-105 shadow-[0_0_20px_rgba(255,255,255,0.4)] cursor-pointer">
+                Comenzar Ahora
+            </button>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-20">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                ¿Por qué elegirnos?
+            </h2>
+            <p class="text-gray-400 text-lg">
+                Ofrecemos una experiencia de aprendizaje única con contenido actualizado, 
+                profesores expertos y una comunidad activa.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition duration-300 border border-zinc-800 group shadow-lg">
+                <div class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-white group-hover:text-black transition">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Contenido Premium</h3>
+                <p class="text-gray-400 leading-relaxed">Acceso ilimitado a material exclusivo creado por líderes de la industria.</p>
+            </div>
+            <div class="bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition duration-300 border border-zinc-800 group shadow-lg">
+                <div class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-white group-hover:text-black transition">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Certificación</h3>
+                <p class="text-gray-400 leading-relaxed">Recibe un certificado oficial al completar el curso para tu CV.</p>
+            </div>
+            <div class="bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition duration-300 border border-zinc-800 group shadow-lg">
+                <div class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-white group-hover:text-black transition">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">A tu Ritmo</h3>
+                <p class="text-gray-400 leading-relaxed">Estudia desde cualquier dispositivo, sin horarios fijos ni presiones.</p>
+            </div>
+            <div class="bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition duration-300 border border-zinc-800 group shadow-lg">
+                <div class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-white group-hover:text-black transition">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Comunidad</h3>
+                <p class="text-gray-400 leading-relaxed">Conecta con miles de estudiantes para resolver dudas y hacer networking.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-zinc-500 mt-auto py-8 border-t border-zinc-900">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-sm text-center md:text-left">
+                <p>&copy; 2026 CodeCraft. Todos los derechos reservados.</p>
+            </div>
+            <div class="flex items-center space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-white transition">Privacidad</a>
+                <a href="#" class="hover:text-white transition">Términos</a>
+                <span class="hidden md:block h-4 w-px bg-zinc-800"></span>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white transition">FB</a>
+                    <a href="#" class="hover:text-white transition">TW</a>
+                    <a href="#" class="hover:text-white transition">IG</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
